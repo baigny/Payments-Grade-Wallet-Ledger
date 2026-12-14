@@ -15,8 +15,6 @@ from wallet.core.errors import DomainError
 from wallet.core.schemas import ErrorResponse
 from wallet.routes import router
 
-import utils.transport
-import utils.session
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 logger = logging.getLogger(__name__)
 app = FastAPI(

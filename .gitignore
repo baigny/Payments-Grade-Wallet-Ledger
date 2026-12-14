@@ -7,7 +7,6 @@ pytest-cache-files-*/
 *.egg-info/
 build/
 dist/
+.env
 .coverage
 htmlcov/
-config.bat
-node_modules
